@@ -7,6 +7,6 @@ Welcome to the project wiki for _etyma_, a tool for visualizing the diachronic r
 
 [_etyma_ live demo](https://www.linkedin.com/in/kevin-edholm-moch/)
 
- - [MVP List](www.github.com/kedholmmoch/etyma/wiki/MVP-list)
+ - [MVP List](www.github.com/kedholmmoch/etyma/wiki/MVP-List)
  - [Timeline](www.github.com/kedholmmoch/etyma/wiki/Timeline)
 
